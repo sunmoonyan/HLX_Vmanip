@@ -2,7 +2,7 @@ local PLUGIN = PLUGIN
 
 PLUGIN.name = "VManip Integration"
 PLUGIN.author = "Sunshi"
-PLUGIN.description = "Joue l'animation de ramassage manuel de VManip quand un joueur ramasse un item, de l'argent ou une cargaison Helix, sans modifier la logique d'Helix."
+PLUGIN.description = "Plays VManip's manual pickup animation when a player picks up a Helix item or money, without modifying Helix's logic."
 
 ix.vmanip = ix.vmanip or {}
 

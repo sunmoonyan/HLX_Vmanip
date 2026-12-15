@@ -65,7 +65,7 @@ end
 local PICKUP_ANIM = "interactslower"
 
 if (!VManip) then
-	MsgC(Color(255, 80, 80), "[ixVmanip] La dependance \"VManip (Base)\" n'a pas ete trouvee.\n")
+	MsgC(Color(255, 80, 80), "[ixVmanip] Dependency \"VManip (Base)\" was not found.\n")
 
 	return
 end
@@ -192,7 +192,7 @@ net.Receive("ixVmanipPickup", function()
 		if (!warnedMissingAnim) then
 			warnedMissingAnim = true
 
-			MsgC(Color(255, 80, 80), "[ixVmanip] La dependance \"VManip - Manual Pickup\" n'a pas ete trouvee.\n")
+			MsgC(Color(255, 80, 80), "[ixVmanip] Dependency \"VManip - Manual Pickup\" was not found.\n")
 		end
 
 		return
@@ -232,4 +232,4 @@ end)
 
 ix.vmanip.bridged = true
 
-MsgC(Color(120, 200, 120), "[ixVmanip] Animation de ramassage manuel de VManip active pour les items d'Helix.\n")
+MsgC(Color(120, 200, 120), "[ixVmanip] VManip manual pickup animation active for Helix items.\n")
